@@ -1,0 +1,6 @@
+{
+  "name": "Money Manager",
+  "description": "High-performance daily money usage manager with real-time analytics, visual dashboards, and secure multi-currency support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
